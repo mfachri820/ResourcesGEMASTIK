@@ -1,0 +1,124 @@
+# ─── Core Scientific Stack ───────────────────────────────────────────────
+numpy
+scipy
+pandas
+ydata-profiling
+matplotlib
+seaborn
+plotly
+bokeh
+altair
+statsmodels
+sympy
+tqdm
+numba
+joblib
+
+# ─── Classical ML / AutoML / Optimization ───────────────────────────────
+scikit-learn
+xgboost
+lightgbm
+catboost
+imbalanced-learn
+mlxtend
+optuna
+
+# ─── Time-Series & Forecasting ──────────────────────────────────────────
+pmdarima
+prophet
+statsforecast
+darts
+tsfresh
+sktime
+ruptures
+pytorch-forecasting
+
+# ─── Image Processing / Feature Extraction ──────────────────────────────
+opencv-python==4.7.0.72 
+# YOU ARE GOING TO NEED opencv-contrib-python
+# scikit-image
+# mahotas
+Pillow
+# imageio
+
+# ─── Deep Learning Frameworks ───────────────────────────────────────────
+torch
+torchvision
+torchaudio
+torchsummary
+torchmetrics
+tensorflow
+keras
+
+# ─── Pretrained CNNs / CV Architectures ─────────────────────────────────
+timm
+segmentation-models-pytorch
+# mmcv
+# mmengine
+#mmsegmentation
+mmdet
+ultralytics
+ISR
+
+# ─── Vision Transformers / CLIP / SSL ───────────────────────────────────
+transformers
+git+https://github.com/mlfoundations/open_clip.git
+sentencepiece
+tokenizers
+lightly
+solo-learn
+huggingface-hub
+
+# ─── Hyperspectral / Remote Sensing ─────────────────────────────────────
+spectral
+rasterio
+gdal
+geopandas
+earthpy
+
+# ─── Super-Resolution / Restoration / Forensics ─────────────────────────
+facexlib
+gfpgan
+pywavelets
+
+# ─── Visualization / Dashboards / Tracking ──────────────────────────────
+dash
+streamlit
+tensorboard
+wandb
+
+# ─── Data Preprocessing & Utilities ─────────────────────────────────────
+pyyaml
+regex
+requests
+jsonpickle
+setuptools
+wheel
+typing-extensions
+python-dateutil
+category-encoders
+feature-engine
+
+# ─── Database / File I/O ────────────────────────────────────────────────
+openpyxl
+xlrd
+pyarrow
+fastparquet
+sqlalchemy
+h5py
+
+# ─── Explainability & Interpretability ──────────────────────────────────
+shap
+lime
+
+# ─── Productivity & Development ─────────────────────────────────────────
+jupyter
+ipykernel
+notebook
+ipywidgets
+rich
+loguru
+colorama
+black
+isort
+pytest

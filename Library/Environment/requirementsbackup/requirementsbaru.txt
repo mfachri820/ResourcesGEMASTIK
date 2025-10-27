@@ -1,0 +1,90 @@
+# ─── Core Scientific Stack ───────────────────────────────────────────────
+numpy
+scipy
+pandas
+matplotlib
+seaborn
+plotly
+statsmodels
+tqdm
+numba
+joblib
+
+# ─── Classical ML / AutoML / Optimization ───────────────────────────────
+scikit-learn
+xgboost
+lightgbm
+catboost
+imbalanced-learn
+mlxtend
+optuna
+
+# ─── Time-Series & Forecasting ──────────────────────────────────────────
+pmdarima
+prophet
+sktime
+tsfresh
+darts
+
+# ─── Image Processing / Feature Extraction ──────────────────────────────
+opencv-python
+scikit-image
+Pillow
+imageio
+albumentations
+
+# ─── Deep Learning Frameworks ───────────────────────────────────────────
+torch
+torchvision
+torchaudio
+torchmetrics
+tensorflow
+keras
+
+# ─── Pretrained CNNs / CV Architectures ─────────────────────────────────
+timm
+segmentation-models-pytorch
+ultralytics
+
+# ─── Vision Transformers / CLIP / SSL ───────────────────────────────────
+transformers
+sentencepiece
+huggingface-hub
+
+# ─── Visualization / Dashboards / Tracking ──────────────────────────────
+streamlit
+tensorboard
+wandb
+
+# ─── Data Preprocessing & Utilities ─────────────────────────────────────
+pyyaml
+regex
+requests
+setuptools
+wheel
+typing-extensions
+python-dateutil
+category-encoders
+feature-engine
+
+# ─── Database / File I/O ────────────────────────────────────────────────
+openpyxl
+pyarrow
+fastparquet
+sqlalchemy
+h5py
+
+# ─── Explainability & Interpretability ──────────────────────────────────
+shap
+lime
+
+# ─── Productivity & Development ─────────────────────────────────────────
+jupyter
+ipykernel
+notebook
+ipywidgets
+rich
+loguru
+black
+isort
+pytest
